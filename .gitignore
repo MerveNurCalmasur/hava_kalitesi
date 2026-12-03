@@ -1,0 +1,5 @@
+venv/
+__pycache__/
+yerel_ayar.py
+*.dump
+.vscode/
